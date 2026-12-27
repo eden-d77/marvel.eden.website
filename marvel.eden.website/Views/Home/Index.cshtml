@@ -2,7 +2,76 @@
     ViewData["Title"] = "Home Page";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+<section class="hero-section">
+
+    <!-- Background Video -->
+    <video autoplay muted loop playsinline class="hero-bg">
+        <source src="~/videos/marvel-intro.mp4" type="video/mp4">
+    </video>
+
+    <!-- Dark Overlay -->
+    <div class="hero-overlay"></div>
+
+    <!-- Content Above Video -->
+    <div class="hero-content">
+        <h1>The Marvel Cinematic Universe</h1>
+
+        <p>
+            Discover the complete watch order, explore iconic teams,
+            and track every movie you've watched!
+        </p>
+
+        <div class="hero-buttons">
+            <a asp-controller="Movies" asp-action="WatchOrder"
+               class="btn btn-danger btn-lg">Watch Order</a>
+
+            <a asp-controller="Movies" asp-action="Index"
+               class="btn btn-outline-light btn-lg">My Archive</a>
+        </div>
+    </div>
+
+</section>
+
+
+<section class="container my-5 py-4">
+
+    <h2 class="section-title mb-4"> Explore The Teams</h2>
+
+    <div class="row g-4">
+      <!-- Team cards will be generated here -->
+
+        <div class="col-12 col-sm-6 col-lg-3">
+            <div class="team-card">
+                <div class="team-icon"> </div>
+                <h3>The Avengers(OG)</h3>
+                <p>Iron Man, Captain America, Thor, Hulk, Black Widow, Hawkeye</p>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+            <div class="team-card">
+                <div class="team-icon"> </div>
+                <h3>Guardians of the Galaxy</h3>
+                <p>Star-Lord, Gamora, Drax, Rocket, Groot</p>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+            <div class="team-card">
+                <div class="team-icon"> </div>
+                <h3>New York Heroes</h3>
+                <p>Spider-Man, Daredevil, Jessica Jones, Luke Cage, Iron Fist</p>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+            <div class="team-card">
+                <div class="team-icon"> </div>
+                <h3>The X-Men</h3>
+                <p>Wolverine, Deadpool Cyclops, Jean Grey, Beast, Nightcrawler</p>
+            </div>
+        </div>
+
+    </div>
+         
+</section>
